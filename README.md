@@ -129,27 +129,6 @@ A team project for managing patients, appointments, medical records and admin op
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Basem-Atiye&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Basem-Atiye&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Basem-Atiye&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Basem-Atiye&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Basem-Atiye&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
-</p>
-
----
-
 ## 🧭 How I Work
 
 ```text
@@ -163,10 +142,6 @@ A team project for managing patients, appointments, medical records and admin op
 ## 🤝 Let's Build Something
 
 I'm open to **freelance projects, collaborations and full-stack roles**. If you have an idea for a web, mobile or desktop app, I'd like to hear about it.
-
-<p align="center">
-  <a href="mailto:basematiye1@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-✉️-38BDF8?style=for-the-badge" /></a>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
