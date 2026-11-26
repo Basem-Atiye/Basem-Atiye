@@ -13,7 +13,6 @@
   <a href="mailto:basematiye1@gmail.com"><img src="https://img.shields.io/badge/Email-basematiye1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/basem-atiye-baab0b31b"><img src="https://img.shields.io/badge/LinkedIn-Basem%20Atiye-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://mohmatix.com"><img src="https://img.shields.io/badge/Live-mohmatix.com-22C55E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Basem-Atiye&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" />
 </p>
 
 ---
